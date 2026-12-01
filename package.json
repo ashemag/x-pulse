@@ -1,0 +1,36 @@
+{
+  "name": "x-pulse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A daily briefing of what's moving on X across AI, frontier tech, robotics, life sciences and national security, with the people and posts leading each topic.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@radix-ui/react-tabs": "^1.2.1",
+    "@supabase/supabase-js": "^2.75.0",
+    "@vercel/functions": "^3.1.4",
+    "clsx": "^2.0.0",
+    "lucide-react": "^0.545.0",
+    "next": "^14.2.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.3.3"
+  }
+}
